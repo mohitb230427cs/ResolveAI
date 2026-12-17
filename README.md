@@ -134,3 +134,9 @@ ResolveAI/
   AGENTS.md              AI-assisted development instructions
   README.md
 ```
+
+## Live Demo
+[Launch ResolveAI](https://resolveai-680a.onrender.com/)
+
+## Live Demo
+[Launch ResolveAI](https://resolveai-680a.onrender.com/)
