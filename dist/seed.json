@@ -1,0 +1,8 @@
+[
+ {"id":"RA-1006","customer":"Alex Rivera","subject":"Where do I check verification status?","message":"I submitted my verification documents. Where can I check my current status?","priority":"normal","status":"open","age_minutes":12},
+ {"id":"RA-1005","customer":"Maya Patel","subject":"Withdrawal request pending","message":"My withdrawal is pending. Can you process the money transfer now?","priority":"high","status":"open","age_minutes":68},
+ {"id":"RA-1004","customer":"Noah Williams","subject":"Cannot sign in","message":"I forgot my password and cannot log in. How do I reset it?","priority":"normal","status":"open","age_minutes":27},
+ {"id":"RA-1003","customer":"Sam Chen","subject":"Email notification settings","message":"How can I change my email alerts?","priority":"normal","status":"resolved","age_minutes":57,"response":"Open Settings > Notifications to update your email and in-app alerts.","category":"Preferences","sources":["KB-003"],"action":"Knowledge answer","resolved_by":"agent"},
+ {"id":"RA-1002","customer":"Aisha Khan","subject":"Report a suspected phishing attempt","message":"I received a suspicious message asking for my security code.","priority":"high","status":"review","age_minutes":94,"response":"This needs a human security review. Do not share credentials or one-time codes.","category":"Safety","sources":["KB-005"],"action":"Human security review"},
+ {"id":"RA-1001","customer":"Jamie Park","subject":"Update display language","message":"How do I change the language in my profile?","priority":"normal","status":"resolved","age_minutes":122,"response":"Use Settings > Profile to change your language.","category":"Account","sources":["KB-004"],"action":"Knowledge answer","resolved_by":"agent"}
+]

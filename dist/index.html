@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ResolveAI support operations workspace">
+<title>ResolveAI — Support Operations</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="app">
+ <aside class="sidebar">
+   <div class="brand"><span class="mark">R</span><div>resolve<span>ai</span><small>Support operations</small></div></div>
+   <div class="workspace"><span class="workspace-icon">N</span><div><strong>Northstar Sandbox</strong><small>Fictional workspace</small></div></div>
+   <nav aria-label="Main navigation">
+    <button class="nav active" data-page="inbox"><span>▤</span> Ticket inbox <b id="nav-count">0</b></button>
+    <button class="nav" data-page="overview"><span>◫</span> Overview</button>
+    <button class="nav" data-page="knowledge"><span>▥</span> Knowledge base</button>
+    <button class="nav" data-page="audit"><span>◷</span> Activity log</button>
+   </nav>
+   <div class="side-bottom"><div class="agent-status"><i></i><div><strong>Agent online</strong><small id="engine-mode">Initialising…</small></div></div><button data-action="reset" class="reset">Reset demo data</button></div>
+ </aside>
+ <main>
+  <header class="top"><div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Ticket inbox</strong></div><div class="top-right"><span class="mode" id="mode">Demo workspace</span><button class="primary" data-action="new">＋ New ticket</button></div></header>
+  <section id="content" aria-live="polite"><p>Loading workspace…</p></section>
+ </main>
+</div>
+<dialog id="ticket-dialog"><form id="ticket-form"><div class="dialog-title"><h2>Create ticket</h2><button type="button" class="icon-button" data-action="close">×</button></div><label>Customer name<input name="customer" required maxlength="80" placeholder="e.g. Alex Rivera"></label><label>Subject<input name="subject" required maxlength="120" placeholder="e.g. Account verification question"></label><label>Message<textarea name="message" required maxlength="2000" rows="5" placeholder="Describe the issue…"></textarea></label><label>Priority<select name="priority"><option value="normal">Normal</option><option value="high">High</option></select></label><div class="dialog-actions"><button type="button" class="secondary" data-action="close">Cancel</button><button class="primary">Create ticket</button></div></form></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="./app.js"></script>
+</body></html>
